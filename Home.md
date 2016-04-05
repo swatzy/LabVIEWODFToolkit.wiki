@@ -1,7 +1,7 @@
 **Sheet**
-"<table:table" and "</table:table>" is sheet node
+    "<table:table" and "</table:table>" is sheet node
 
-"<table:table-row> and </table:table-row>" <--- 1st statement gives the total number of columns (need to test this)
+    "<table:table-row> and </table:table-row>" <--- 1st statement gives the total number of columns (need to test this)
 
 Then it goes table:table-row...that consists of table:table-cell (s) 
 
