@@ -35,3 +35,7 @@ Load a template ODS from filepath, parse it into XML sheets and data
 
 **Add Sheet**
 Insert new sheet, check the name for uniqueness
+
+**Update Sheet**
+Replace all of a sheets data with new data, add sheet if it doesn't exist
+
