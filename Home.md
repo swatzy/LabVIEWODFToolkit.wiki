@@ -1,5 +1,5 @@
 **Sheet**
-"<table:table and </table:table>" is sheet node
+"<table:table" and "</table:table>" is sheet node
 
 "<table:table-row> and </table:table-row>" <--- 1st statement gives the total number of columns (need to test this)
 
