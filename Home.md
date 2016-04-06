@@ -27,15 +27,29 @@ the xml page will get deleted if the data gets changed, this will need recreatin
 8. Open Document
 9. Close Document
 
-**Create Document**
+**1. Create Document**
 Just initialise
 
-**Load Template**
-Load a template ODS from filepath, parse it into XML sheets and data
+**2. Load Template**
+Load a template ODS from filepath, parse it into XML sheets and data, maybe save template to temporary file and link to that.
 
-**Add Sheet**
-Insert new sheet, check the name for uniqueness
+**3. Add Sheet**
+Insert new sheet, check the name for uniqueness, input the sheet index perhaps to allow some control about where sheets are added
 
-**Update Sheet**
-Replace all of a sheets data with new data, add sheet if it doesn't exist
+**4. Update Sheet**
+Replace all of a sheets data with new data, add sheet if it doesn't exist, xml would get deleted and an empty xml entry could be used to force a create xml task.
 
+**5. Get Sheet**
+Input a sheet name to pull out all sheet data
+
+**6. Get Sheets**
+Only pull out an array of strings for all the sheets.
+
+**7. Save ODS**
+For any sheet with no xml, create the xml and add to the header and footer text from the template. Replace the content.xml from the tmp template.ods and store in required location and name.
+
+**8. Open Document**
+Open existing document
+
+**9. Close Document**
+Close a document and all its references
